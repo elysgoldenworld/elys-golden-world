@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elyra Aurelio — Bioengineering, Systems & Life After Dark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Glow Background -->
+  <div class="ambient-glow glow-gold"></div>
+  <div class="ambient-glow glow-magenta"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <a href="#" class="brand">
+      <span class="brand-emblem">EA</span>
+      <span class="brand-name">ELYRA AURELIO</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#journal">Journal</a>
+      <a href="#media">Media</a>
+      <button class="btn-magenta" id="openBookingBtn">Book / Connect</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <p class="eyebrow">BIOLOGICAL ENGINEERING • COMPUTATIONAL SYSTEMS • CREATIVE</p>
+      <h1>Engineering living systems & sustainable hardware—documenting the builds and life after dark.</h1>
+      <p class="hero-sub">
+        Building predictive epigenetic simulators, autonomous soil-restoration systems, and a fresh life out of state. 
+        Where high-glamour aesthetics meet first-principles engineering.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-gold">Explore Projects</a>
+        <a href="#newsletter" class="btn-outline">Join the Newsletter</a>
+      </div>
+      <div class="social-strip">
+        <a href="https://youtube.com" target="_blank" rel="noopener">YouTube ↗</a>
+        <span>•</span>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram (@elys.golden.world) ↗</a>
+        <span>•</span>
+        <a href="#links" id="openLinksBtn">Quick Bio Links ↗</a>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Systems & Prototypes</h2>
+        </div>
+        <div class="filter-tabs" role="tablist">
+          <button class="tab active" data-filter="all">All</button>
+          <button class="tab" data-filter="bio">Bio-Simulations</button>
+          <button class="tab" data-filter="hardware">Hardware & Robotics</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project 1 -->
+        <article class="card project-card" data-category="bio">
+          <div class="card-tag">COMPUTATIONAL BIOLOGY</div>
+          <h3>Epigenetic & Developmental Outcome Simulator</h3>
+          <p>
+            Interactive 3D developmental modeling exploring <em>Igf2/H19</em> imprinting dynamics, 
+            reconstructed zygote viability, and stage survival mechanics.
+          </p>
+          <div class="card-meta">
+            <span>3D Modeling</span>
+            <span>Gene Expression</span>
+            <span>Web App</span>
+          </div>
+          <div class="card-footer">
+            <button class="link-gold project-detail-btn" data-project="epigenetic">Inspect Architecture →</button>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card project-card" data-category="hardware">
+          <div class="card-tag">ENVIRONMENTAL HARDWARE</div>
+          <h3>Autonomous Soil Restoration System</h3>
+          <p>
+            End-to-end environmental engineering system integrating chemical-mineral observation cycles, 
+            custom I/O telemetry, and modular field schematics.
+          </p>
+          <div class="card-meta">
+            <span>Systems Design</span>
+            <span>Telemetry I/O</span>
+            <span>Prototype</span>
+          </div>
+          <div class="card-footer">
+            <button class="link-gold project-detail-btn" data-project="soil">Inspect Schematics →</button>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card project-card" data-category="hardware">
+          <div class="card-tag">ROBOTICS & SYSTEMS</div>
+          <h3>Electrathon & Applied Robotics Lab</h3>
+          <p>
+            Chassis electronics, hydraulic actuation tests, and VEX V5 kinematic programming 
+            developed across competitive engineering builds.
+          </p>
+          <div class="card-meta">
+            <span>Electronics</span>
+            <span>Kinematics</span>
+            <span>Hardware</span>
+          </div>
+          <div class="card-footer">
+            <button class="link-gold project-detail-btn" data-project="robotics">View Lab Notes →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Learn & Build Journal -->
+    <section id="journal" class="section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">WRITING & RESEARCH</p>
+          <h2>The Learn & Build Journal</h2>
+        </div>
+      </div>
+
+      <div class="journal-grid">
+        <div class="journal-column">
+          <h3 class="column-title"><span class="dot-gold"></span> Learn — Technical Deep Dives</h3>
+          <div class="article-list">
+            <a href="#" class="article-item" data-article="imprinting">
+              <span class="article-date">DEEP DIVE • BIOENGINEERING</span>
+              <h4>Why Genomic Imprinting Makes Mammalian Cloning So Fragile</h4>
+              <p>Breaking down Igf2/H19 methylation mechanics and developmental bottlenecks.</p>
+            </a>
+            <a href="#" class="article-item" data-article="soil-chem">
+              <span class="article-date">SYSTEMS • ECOLOGY</span>
+              <h4>Designing a 14-Day Soil Mineral Feedback Loop</h4>
+              <p>Translating environmental observation windows into automated hardware responses.</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="journal-column">
+          <h3 class="column-title"><span class="dot-magenta"></span> Build — Logs & Process</h3>
+          <div class="article-list">
+            <a href="#" class="article-item" data-article="sim-build">
+              <span class="article-date">BUILD LOG • 01</span>
+              <h4>Structuring a 3D Developmental Simulator in Vanilla JS</h4>
+              <p>Separating rendering state from biological probability tables without framework bloat.</p>
+            </a>
+            <a href="#" class="article-item" data-article="fresh-start">
+              <span class="article-date">ESSAY • LIFE & DESIGN</span>
+              <h4>Starting Over Out of State: Building an Identity & Lab From Zero</h4>
+              <p>On aesthetic discipline, late-night prototyping, and documenting the process in public.</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Media & YouTube Hub -->
+    <section id="media" class="section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">BROADCASTS</p>
+          <h2>Latest on YouTube & Instagram</h2>
+        </div>
+      </div>
+
+      <div class="media-grid">
+        <div class="card video-feature">
+          <div class="video-placeholder">
+            <span class="badge-magenta">FEATURED EPISODE</span>
+            <h3>Moving Out of State & Building a Bio-Simulator From Scratch — Ep. 01</h3>
+            <p>Replace this frame with your YouTube embed iframe once your channel trailer or Ep. 01 is live.</p>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="btn-gold">Watch on YouTube ↗</a>
+          </div>
+        </div>
+
+        <div class="card ig-hub" id="links">
+          <div class="card-tag">@ELYS.GOLDEN.WORLD</div>
+          <h3>Quick Social Hub</h3>
+          <p>Direct links for Instagram visitors—no third-party link-in-bio needed.</p>
+          <div class="quick-links-stack">
+            <a href="#projects" class="quick-link">01. Interactive Bio-Simulator & Projects <span>→</span></a>
+            <a href="#journal" class="quick-link">02. Read the Learn & Build Articles <span>→</span></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="quick-link">03. Latest YouTube Build Vlog <span>↗</span></a>
+            <button class="quick-link" id="quickBookTrigger">04. Collaborations, Mentors & Inquiries <span>+</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="section">
+      <div class="newsletter-box">
+        <div>
+          <p class="eyebrow">DISPATCHES AFTER DARK</p>
+          <h2>Notes on Bioengineering, Builds & Becoming</h2>
+          <p>Occasional high-signal dispatches covering new prototypes, research rabbit holes, and behind-the-scenes updates. Zero spam.</p>
+        </div>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address..." required />
+          <button type="submit" class="btn-magenta">Subscribe</button>
+        </form>
+        <p id="newsletterStatus" class="form-status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Elyra Aurelio • Built in obsidian, gold & magenta.</p>
+    <div class="footer-links">
+      <a href="#projects">Projects</a>
+      <a href="#journal">Journal</a>
+      <a href="#links">Bio Links</a>
+    </div>
+  </footer>
+
+  <!-- Modal for Project Details & Bookings -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close modal">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
